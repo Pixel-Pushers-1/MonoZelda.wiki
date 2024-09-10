@@ -7,7 +7,8 @@
 <br>*(Anchor describes the origin of the sprite. For example, Position will be in the center of the sprite if [Anchor == AnchorType.center].)*
 - Animating (bool)
 
-#### Other necessary data is passed in from SpriteDict and not stored internally:
+#### Other Data
+*Other necessary data is passed in from SpriteDict and not stored internally:*
 - Texture (Texture2D)
 - Position (Point)
 <br>
