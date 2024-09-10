@@ -1,3 +1,5 @@
+###Note: In general, Sprites should not be constructed outside of SpriteDicts and dedicated construction classes. If you want to draw a sprite, use a [SpriteDict](https://github.com/Pixel-Pushers-3902/MonoZelda/wiki/SpriteDict-Class).
+
 #### Public Properties:
 - SourceRect (Rectangle)
 - NumFrames (int)
