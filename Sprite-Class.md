@@ -2,7 +2,7 @@
 
 #### Public Properties:
 - SourceRect (Rectangle)
-- NumFrames (int)
+- FrameCount (int)
 - Size (float)
 <br>*(Size is a __multiplier__ value, not the pixel size of the destination rect. Destination rect size will be [source rect * size].)*
 - Anchor (AnchorType enum: center, topLeft)
