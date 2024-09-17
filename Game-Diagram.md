@@ -18,7 +18,7 @@ graph LR
 
     subgraph Commands
         G[GameCommands]
-        I[PlayerCommand]
+        I[PlayerCommands]
     end
     
     A --> B
@@ -27,6 +27,7 @@ graph LR
     E --> D
     G --> B
     G --> C
+    G --> A  %% Added link to MonoZeldaGame
     F --> H
     I --> F
     I --> B
