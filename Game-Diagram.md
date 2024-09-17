@@ -1,48 +1,47 @@
 ```mermaid
 graph LR
     subgraph GameLoop
-        A[MonoZeldaGame.cs]
+        MonoZeldaGame[MonoZeldaGame.cs]
     end
 
     subgraph Controllers
-        B[KeyboardController]
-        C[MouseController]
-        F[PlayerController]
-        L[EnemyController]
+        KeyboardController[KeyboardController]
+        MouseController[MouseController]
+        PlayerController[PlayerController]
+        EnemyController[EnemyController]
     end
 
     subgraph SpriteManagement
-        D[SpriteDrawer]
-        E[SpriteDict]
+        SpriteDrawer[SpriteDrawer]
+        SpriteDict[SpriteDict]
     end
 
     subgraph Commands
-        G[GameCommands]
-        I[PlayerCommands]
+        GameCommands[GameCommands]
+        PlayerCommands[PlayerCommands]
     end
 
     subgraph GameObjects
-        H[Player]
-        J[Enemy]
-        K[Tile]
+        Player[Player]
+        Enemy[Enemy]
+        Tile[Tile]
     end
     
-    A --> B
-    A --> C
-    A --> D
-    A --> L
-    E --> D
-    G --> B
-    G --> C
-    G --> A
-    F --> H
-    I --> F
-    I --> B
-    I --> C
-    L --> J
-    H --> E
-    J --> E
-    K --> E
-
+    MonoZeldaGame --> KeyboardController
+    MonoZeldaGame --> MouseController
+    MonoZeldaGame --> SpriteDrawer
+    MonoZeldaGame --> EnemyController
+    SpriteDict --> SpriteDrawer
+    GameCommands --> KeyboardController
+    GameCommands --> MouseController
+    GameCommands --> MonoZeldaGame
+    PlayerController --> Player
+    PlayerCommands --> PlayerController
+    PlayerCommands --> KeyboardController
+    PlayerCommands --> MouseController
+    EnemyController --> Enemy
+    Player --> SpriteDict
+    Enemy --> SpriteDict
+    Tile --> SpriteDict
 
 ```
