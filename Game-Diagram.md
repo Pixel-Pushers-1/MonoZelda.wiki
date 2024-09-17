@@ -8,7 +8,6 @@ graph LR
         B[KeyboardController]
         C[MouseController]
         F[PlayerController]
-        H[Player]
     end
 
     subgraph SpriteManagement
@@ -19,6 +18,12 @@ graph LR
     subgraph Commands
         G[GameCommands]
         I[PlayerCommands]
+    end
+
+    subgraph GameObjects
+        H[Player]
+        J[Enemy]
+        K[Tile]
     end
     
     A --> B
