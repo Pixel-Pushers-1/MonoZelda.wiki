@@ -1,4 +1,5 @@
-graph TD
+```mermaid
+graph TD;
     A[MonoZeldaGame.cs]
     B[KeyboardController]
     C[MouseController]
@@ -15,3 +16,4 @@ graph TD
     G --> B
     G --> C
     G --> F
+```
