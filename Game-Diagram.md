@@ -27,7 +27,7 @@ graph LR
     E --> D
     G --> B
     G --> C
-    G --> A  %% Added link to MonoZeldaGame
+    G --> A
     F --> H
     I --> F
     I --> B
