@@ -37,5 +37,9 @@ graph LR
     I --> F
     I --> B
     I --> C
+    
+    H --> E
+    J --> E
+    K --> E
 
 ```
