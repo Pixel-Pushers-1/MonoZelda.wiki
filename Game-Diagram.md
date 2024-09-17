@@ -8,6 +8,7 @@ graph LR
         B[KeyboardController]
         C[MouseController]
         F[PlayerController]
+        L[EnemyController]
     end
 
     subgraph SpriteManagement
@@ -37,7 +38,7 @@ graph LR
     I --> F
     I --> B
     I --> C
-    
+    L --> J
     H --> E
     J --> E
     K --> E
