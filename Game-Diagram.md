@@ -28,7 +28,6 @@ graph TD
     E --> D
     G --> B
     G --> C
-    G --> F
     F --> H
     I --> F
 ```
