@@ -1,5 +1,5 @@
 ```mermaid
-graph TD
+graph LR
     subgraph GameLoop
         A[MonoZeldaGame.cs]
     end
@@ -24,10 +24,12 @@ graph TD
     A --> B
     A --> C
     A --> D
-    A --> F
     E --> D
     G --> B
     G --> C
     F --> H
     I --> F
+    I --> B
+    I --> C
+
 ```
