@@ -6,3 +6,4 @@ Welcome to the MonoZelda wiki!
 <br><br>[Sprite Class](https://github.com/Pixel-Pushers-3902/MonoZelda/wiki/Sprite-Class)
 <br>[SpriteDict Class](https://github.com/Pixel-Pushers-3902/MonoZelda/wiki/SpriteDict-Class)
 <br>[SpriteDrawer Class](https://github.com/Pixel-Pushers-3902/MonoZelda/wiki/SpriteDrawer-Class)
+<br>[SpriteSheetParser Class](https://github.com/Pixel-Pushers-1/MonoZelda/wiki/SpriteSheetParser)
