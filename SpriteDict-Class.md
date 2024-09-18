@@ -1,30 +1,28 @@
-This class acts as a dictionary of <string (spriteName), Sprite> for use in objects.
+This class acts as a dictionary of sprites associated with sprite names for use in objects.
 <br>After a SpriteDict is created, exactly one sprite will be drawn every draw frame.
-<br><br>
+
+<br>
 
 ### Construction:
-This will be decided later. Some options for storing sprite data:
-- One class per SpriteDict
-- One masterclass for ALL SpriteDicts
-- JSON files 
+`SpriteDict(Texture2D texture, string csvName, int priority, Point position)`
+- `texture`: Texture for the `SpriteDict` to draw sprites from.
+- `csvName`: Path of the CSV file that contains source rect and sprite data to populate the `SpriteDict`.
+- `priority`: The priority value that [`SpriteDrawer`](https://github.com/Pixel-Pushers-1/MonoZelda/wiki/SpriteDrawer-Class) will use to draw all `SpriteDicts`.
+- `position`: The initial position at which to draw the sprite.
 
-SpriteDicts could be initalized on game start, level load, or on a when-need-basis.
-<br><br>
+<br>
 
 ### Properties:
-- Position (Point)
-- Enabled (bool)
-<br>*(No sprite will be drawn when ```Enabled == false```.)*
+- `Point Position`
+- `bool Enabled`
+<br>*(No sprite will be drawn when `Enabled == false`.)*
+
 <br>
 
 ### Methods:
-#### bool SetSprite(string spriteName)
-Sets the currently-shown sprite to the sprite associated with spriteName.
+#### `void SetSprite(string spriteName)`
+Sets the currently-shown sprite to the sprite associated with `spriteName`.
 
-Returns true if the set was a success, or false if it was not (for example no sprite was found with the name spriteName).
-<br>*(Could change to be a void method that creates a warning or error when a sprite isn't found.)*
-
-#### Sprite GetSprite(string spriteName)
-Returns the sprite associated with spriteName.
-<br><br><br>
-*(this wiki page will be expanded upon as i continue work on sprite drawing.)*
+#### `void Draw(SpriteBatch spriteBatch, GameTime gameTime)`
+Draws the currently set sprite.
+<br>*Note: In general, this method should only be called by [`SpriteDrawer`](https://github.com/Pixel-Pushers-1/MonoZelda/wiki/SpriteDrawer-Class).*
