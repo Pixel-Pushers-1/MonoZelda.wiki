@@ -9,17 +9,17 @@ Here is your list converted into a markdown checklist:
 - [x] Stairs
 
 ### Environment (tile or part of background)
-- [ ] White brick
-- [ ] Ladders
-- [ ] Blue floor
-- [ ] Blue sand
+- [x] White brick
+- [x] Ladders
+- [x] Blue floor
+- [x] Blue sand
 
 ### Environment (other)
-- [ ] Walls / room border
-- [ ] Open door
-- [ ] Bombed wall opening
-- [ ] Keyhole locked door
-- [ ] Diamond symbol locked door
+- [x] Walls / room border `I called this a Room`
+- [x] Open door `Doorway`
+- [x] Bombed wall opening `BombableWall`
+- [x] Keyhole locked door `LockedDoor`
+- [x] Diamond symbol locked door `DiamondDoor`
 
 ### Player and “friendly” projectiles
 - [ ] Link
