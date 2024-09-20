@@ -18,7 +18,7 @@ Here is your list converted into a markdown checklist:
 - [x] Walls / room border `I called this a Room`
 - [x] Open door `Doorway`
 - [x] Bombed wall opening `BombableWall`
-- [x] Keyhole locked door `LockedDoor`
+- [x] Keyhole locked door `KeyDoor`
 - [x] Diamond symbol locked door `DiamondDoor`
 
 ### Player and “friendly” projectiles
