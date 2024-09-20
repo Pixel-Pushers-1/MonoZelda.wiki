@@ -1,12 +1,12 @@
 Here is your list converted into a markdown checklist:
 
 ### Environment (tiles)
-- [ ] Statues
-- [ ] Square block
-- [ ] Push-able block
-- [ ] Fire
-- [ ] Blue gap (unwalkable)
-- [ ] Stairs
+- [x] Statues
+- [x] Square block
+- [x] Push-able block
+- [x] Fire
+- [x] Blue gap (unwalkable)
+- [x] Stairs
 
 ### Environment (tile or part of background)
 - [ ] White brick
