@@ -4,7 +4,7 @@ Here is your list converted into a markdown checklist:
 - [x] Statues
 - [x] Square block
 - [x] Push-able block
-- [x] Fire
+- [ ] Fire
 - [x] Blue gap (unwalkable)
 - [x] Stairs
 
