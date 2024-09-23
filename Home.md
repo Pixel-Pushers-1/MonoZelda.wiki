@@ -1,5 +1,9 @@
 Welcome to the MonoZelda wiki!
 
+[Project Requirements](https://github.com/Pixel-Pushers-1/MonoZelda/wiki/Project-Requirements)
+
+[Game Diagram](https://github.com/Pixel-Pushers-1/MonoZelda/wiki/Game-Diagram)
+
 ## Sprite Drawing
 [Sprite Drawing Guide](https://github.com/Pixel-Pushers-3902/MonoZelda/wiki/Sprite-Drawing-Guide)
 <br>[Class Relations Diagram](https://github.com/Pixel-Pushers-3902/MonoZelda/wiki/Sprite-Drawing-Class-Relations-Diagram)
