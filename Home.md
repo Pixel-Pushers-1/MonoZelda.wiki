@@ -1,5 +1,7 @@
 Welcome to the MonoZelda wiki!
 
+[Sprint 5 Ideas](https://github.com/Pixel-Pushers-1/MonoZelda/wiki/Sprint-5-Ideas)
+
 [Project Requirements](https://github.com/Pixel-Pushers-1/MonoZelda/wiki/Project-Requirements)
 
 [Game Diagram](https://github.com/Pixel-Pushers-1/MonoZelda/wiki/Game-Diagram)
