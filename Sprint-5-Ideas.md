@@ -7,4 +7,7 @@
 - Portals
 - Procedural dungeon generation
 - Save states / save system
+- Controller support
+- Local multiplayer
+
 
