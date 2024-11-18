@@ -13,7 +13,7 @@
 - Local multiplayer
 
 
-
+WHAT WE DECIDED: 
 - RPG elements (leveling up, etc.)
 - Procedural dungeon generation
 - Controller support
