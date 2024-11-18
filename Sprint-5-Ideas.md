@@ -18,6 +18,7 @@ WHAT WE DECIDED:
 - Procedural dungeon generation
 - Controller support
 - Shaders (sounds hard)
+- Save states / save system
 <br>- Save player state
 <br>- Save room layout
 
