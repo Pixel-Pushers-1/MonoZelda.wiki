@@ -25,9 +25,9 @@
 <br>- Save room layout
 NOTES:
 
-Menu to select game mode 
-NORMAL
-INFINITE MODE -> Procedural Generation Stuff
+Menu to select game mode:
+<br>CLASSIC MODE *-> (basically the game as it was for sprint 4)*
+<br>INFINITE MODE / RPG MODE *-> Procedural Generation Stuff*
 
 <br>
 
