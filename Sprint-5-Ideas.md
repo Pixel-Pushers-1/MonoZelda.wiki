@@ -1,3 +1,4 @@
+### Brainstorming
 - New dungeon
 - Section of overworld (a few new enemies)
 - RPG elements (leveling up, etc.)
@@ -13,7 +14,7 @@
 - Local multiplayer
 
 
-WHAT WE DECIDED: 
+### WHAT WE DECIDED: 
 - RPG elements (leveling up, etc.)
 - Procedural dungeon generation
 - Controller support
