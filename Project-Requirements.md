@@ -22,68 +22,68 @@ Here is your list converted into a markdown checklist:
 - [x] Diamond symbol locked door `DiamondDoor`
 
 ### Player and “friendly” projectiles
-- [ ] Link
-- [ ] Wooden Sword
-- [ ] Sword beam
-- [ ] Arrows
-- [ ] Boomerang
+- [x] Link
+- [x] Wooden Sword
+- [x] Sword beam
+- [x] Arrows
+- [x] Boomerang
 
 ### Systems
-- [ ] Sound effects
-- [ ] Music
-- [ ] Collision handling
+- [x] Sound effects
+- [x] Music
+- [x] Collision handling
 - [ ] Game state logic (pause, Item selection)
-- [ ] Start screen
+- [x] Start screen
 
 ### Items
-- [ ] Compass
-- [ ] Map
-- [ ] Key
-- [ ] Heart container
-- [ ] Triforce piece
+- [x] Compass
+- [x] Map
+- [x] Key
+- [x] Heart container
+- [x] Triforce piece
 - [ ] Wooden boomerang
 - [ ] Bow
-- [ ] Heart
-- [ ] Rupee
-- [ ] Arrow
-- [ ] Bomb
-- [ ] Fairy
-- [ ] Clock
-- [ ] Blue Candle
+- [x] Heart
+- [x] Rupee
+- [x] Arrow
+- [x] Bomb
+- [x] Fairy
+- [x] Clock
+- [x] Blue Candle
 - [ ] Blue Potion
 
 ### Enemies and harmful projectiles
-- [ ] Bat (keese)
-- [ ] Skeleton (stalfos)
-- [ ] Dog-like monster (goriya)
+- [x] Bat (keese)
+- [x] Skeleton (stalfos)
+- [x] Dog-like monster (goriya)
 - [ ] Jelly (gel-small and zol-big)
-- [ ] Hand (wall master)
-- [ ] Spike cross (trap)
+- [x] Hand (wall master)
+- [x] Spike cross (trap)
 - [ ] Snake (rope)
-- [ ] Boss/Dragon (aquamentus)
-- [ ] Boss/Dragon fireballs
+- [x] Boss/Dragon (aquamentus)
+- [x] Boss/Dragon fireballs
 - [ ] Boss/Dinosaur (Dodongo)
-- [ ] Enemy cloud appearance
-- [ ] Enemy death explosion
+- [x] Enemy cloud appearance
+- [x] Enemy death explosion
 
 ### NPCs and neutral projectiles
 - [ ] Old man
-- [ ] Flame in old man room
+- [x] Flame in old man room
 - [ ] Link’s candle flame
 - [ ] Link’s bombs
 
 ### Gameplay HUD elements
-- [ ] LEVEL-#
-- [ ] Map from map item
-- [ ] Map icon for player
-- [ ] Triforce location icon given from compass
-- [ ] Rupee, key, bomb counts
-- [ ] Selected inventory item
+- [x] LEVEL-#
+- [x] Map from map item
+- [x] Map icon for player
+- [x] Triforce location icon given from compass
+- [x] Rupee, key, bomb counts
+- [x] Selected inventory item
 - [ ] Current sword
-- [ ] Life max hearts and current heart count
+- [x] Life max hearts and current heart count
 
 ### Inventory HUD screen elements
 - [ ] Icons for obtained items
 - [ ] Item selection indicator
 - [ ] Indicators of collected map and compass
-- [ ] Map created room by room based on player movement in the dungeon
+- [x] Map created room by room based on player movement in the dungeon
