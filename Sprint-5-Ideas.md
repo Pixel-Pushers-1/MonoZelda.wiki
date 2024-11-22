@@ -44,7 +44,7 @@ Level up rewards:
 - Change player color
 
 More items?:
-- Speed boost
+- Temporary speed boost
 - Damage multiplier for some time
 - Kill/damage all enemies on screen
 - A bunch of xp
