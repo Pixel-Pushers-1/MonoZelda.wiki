@@ -1,4 +1,4 @@
-Here is your list converted into a markdown checklist:
+## From Requirements Doc:
 
 ### Environment (tiles)
 - [x] Statues
@@ -9,17 +9,17 @@ Here is your list converted into a markdown checklist:
 - [x] Stairs
 
 ### Environment (tile or part of background)
-- [x] White brick
+- [x] White brick 
 - [x] Ladders
-- [x] Blue floor
+- [x] Blue floor 
 - [x] Blue sand
 
 ### Environment (other)
-- [x] Walls / room border `I called this a Room`
-- [x] Open door `Doorway`
-- [x] Bombed wall opening `BombableWall`
-- [x] Keyhole locked door `KeyDoor`
-- [x] Diamond symbol locked door `DiamondDoor`
+- [x] Walls / room border
+- [x] Open door
+- [x] Bombed wall opening 
+- [x] Keyhole locked door
+- [x] Diamond symbol locked door
 
 ### Player and “friendly” projectiles
 - [x] Link
@@ -32,8 +32,8 @@ Here is your list converted into a markdown checklist:
 - [x] Sound effects
 - [x] Music
 - [x] Collision handling
-- [ ] Game state logic (pause, Item selection)
-- [x] Start screen
+- [x] Game state logic (pause, Item selection)
+- [x] Start screen 
 
 ### Items
 - [x] Compass
@@ -42,35 +42,43 @@ Here is your list converted into a markdown checklist:
 - [x] Heart container
 - [x] Triforce piece
 - [ ] Wooden boomerang
-- [ ] Bow
+<br> ***in PR***
+- [x] Bow
+<br> ***in PR***
 - [x] Heart
 - [x] Rupee
-- [x] Arrow
+- [ ] Arrow
+<br> *arrow item?*
 - [x] Bomb
 - [x] Fairy
+<br> *might need slight adjustments*
 - [x] Clock
 - [x] Blue Candle
-- [ ] Blue Potion
+<br> * are you supposed to pick this up somewhere or just immediately have it?*
+- [x] Blue Potion
 
 ### Enemies and harmful projectiles
 - [x] Bat (keese)
 - [x] Skeleton (stalfos)
 - [x] Dog-like monster (goriya)
-- [ ] Jelly (gel-small and zol-big)
+- [x] Jelly (gel-small and zol-big)
 - [x] Hand (wall master)
 - [x] Spike cross (trap)
 - [ ] Snake (rope)
+<br> ***in PR***
 - [x] Boss/Dragon (aquamentus)
 - [x] Boss/Dragon fireballs
 - [ ] Boss/Dinosaur (Dodongo)
+<br> ***in PR***
 - [x] Enemy cloud appearance
 - [x] Enemy death explosion
 
 ### NPCs and neutral projectiles
-- [ ] Old man
+- [x] Old man
+<br> *add more to old man room? text?*
 - [x] Flame in old man room
-- [ ] Link’s candle flame
-- [ ] Link’s bombs
+- [x] Link’s candle flame
+- [x] Link’s bombs
 
 ### Gameplay HUD elements
 - [x] LEVEL-#
@@ -79,11 +87,16 @@ Here is your list converted into a markdown checklist:
 - [x] Triforce location icon given from compass
 - [x] Rupee, key, bomb counts
 - [x] Selected inventory item
-- [ ] Current sword
+- [x] Current sword
+<br> *static; needs to change for RPG elements*
 - [x] Life max hearts and current heart count
+<br> *needs to stack into 2 rows and have a hard limit to prevent large numbers of hearts getting drawn offscreen*
 
 ### Inventory HUD screen elements
-- [ ] Icons for obtained items
+- [x] Icons for obtained items
 - [ ] Item selection indicator
+<br> ***in PR***
 - [ ] Indicators of collected map and compass
+<br> ***in PR***
 - [x] Map created room by room based on player movement in the dungeon
+
